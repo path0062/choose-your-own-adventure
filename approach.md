@@ -7,3 +7,6 @@ You have only a few seconds to react. The System is silent, offering no more dat
 ---
 
 What do you do?
+
+1. [Warn the engineer](warn.md)
+2. Neutralize the colleague
