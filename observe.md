@@ -1,9 +1,10 @@
 ## Observe the Situation
 
-You press yourself against a stack of rusty pipes, a silent observer in the dark. The conversation between the engineer and his colleague is tense, their voices barely audible. You watch as the colleague hands the engineer a small, metallic flash drive. The engineer's face pales as he looks at it, a flicker of fear in his eyes.
+You decide to stay in the shadows, watching the two figures interact. The engineer, with his backpack slung over one shoulder, hands over a sleek silver flash drive. The colleague nods, a faint, predatory smile on his face.
 
-The System's data finally updates, showing a red flag on the colleague's profile—he's a known associate of a rival corporation. The flash drive is a data weapon. You can try to stop the exchange now, before the drive changes hands, or you can wait and follow them after they leave the warehouse to see where they go.
+The System, which has been silent since the number appeared, hums to life on your device. The message is short: Threat detected. Subject is highly armed.
 
----
+You now have a choice. You can let the exchange happen and follow the colleague, or you can intervene now.
 
-What do you do?
+1. Follow the colleague
+2. [Subdue the threat](subdue.md)
