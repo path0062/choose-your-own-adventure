@@ -6,4 +6,9 @@ The number belongs to a civil engineer, a man who has been outspoken about struc
 
 As you step into the shadows of the warehouse, you spot your target deep in conversation with a colleague, oblivious to the danger. You can't be sure who the threat is or what their target is. Do you approach the engineer directly and warn him, or do you stay hidden and observe him and his colleague?
 
+---
+
 What do you do?
+
+1. Approach the Engineer
+2. Observe the Situation
