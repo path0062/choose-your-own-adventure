@@ -10,5 +10,3 @@ What do you do?
 
 1. Approach the Engineer
 2. [Observe the Situation](observe.md)
-
-
