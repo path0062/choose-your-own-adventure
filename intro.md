@@ -8,5 +8,5 @@ As you step into the shadows of the warehouse, you spot your target deep in conv
 
 What do you do?
 
-1. Approach the Engineer
+1. [Approach the Engineer](approach.md)
 2. [Observe the Situation](observe.md)
